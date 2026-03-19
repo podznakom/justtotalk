@@ -24,7 +24,7 @@
 Ask Codex:
 
 ```text
-Use $skill-installer to install https://github.com/evsyukovsmm-pixel/justtotalk/tree/main/skills/justtotalk
+Use $skill-installer to install https://github.com/podznakom/justtotalk/tree/main/skills/justtotalk
 ```
 
 You can hand that line to another Codex agent and it can install the skill by itself.

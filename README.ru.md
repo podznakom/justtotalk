@@ -24,7 +24,7 @@
 Можно просто попросить Codex:
 
 ```text
-Use $skill-installer to install https://github.com/evsyukovsmm-pixel/justtotalk/tree/main/skills/justtotalk
+Use $skill-installer to install https://github.com/podznakom/justtotalk/tree/main/skills/justtotalk
 ```
 
 Эту строку можно передать другому агенту Codex, и он сам установит скилл из репозитория.
