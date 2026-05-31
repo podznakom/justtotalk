@@ -1,12 +1,13 @@
-# justtotalk [![en](https://img.shields.io/badge/lang-en-blue.svg)](README.md) [![ru](https://img.shields.io/badge/lang-ru-green.svg)](README.ru.md)
+# Machine Talk [![en](https://img.shields.io/badge/lang-en-blue.svg)](README.md) [![ru](https://img.shields.io/badge/lang-ru-green.svg)](README.ru.md)
 
-> Read-only скилл для Codex, который ставит кодинг на паузу и объясняет код, систему и идеи фич простым человеческим языком.
+> Read-only скилл для Codex, который ставит кодинг на паузу и объясняет код, системы, workflow, риски и идеи фич простым языком с большими ASCII-диаграммами, когда визуализация помогает.
 
-`justtotalk` — это отдельный репозиторий с одним Codex-скиллом и одной понятной задачей: не лезть сразу в реализацию, а сначала посмотреть реальный проект, разобрать его и перевести техническую сложность в спокойное и понятное объяснение для не-программистов, вайбкодеров, фаундеров и продуктовых людей.
+`Machine Talk` — это отдельный Codex-скилл с одной понятной задачей: не лезть сразу в реализацию, а сначала посмотреть реальный проект, разобрать его и перевести техническую сложность в спокойное и понятное объяснение для не-программистов, вайбкодеров, фаундеров и продуктовых людей.
 
 ## Что Он Делает
 
-- объясняет файлы, потоки, API и поведение фич простыми словами
+- объясняет файлы, потоки, API, архитектуру и поведение фич простыми словами
+- рисует большие понятные ASCII-диаграммы для систем, пайплайнов, рисков и многошаговых идей, когда это помогает
 - сразу переводит жаргон в нормальный человеческий язык
 - работает строго в read-only режиме и не редактирует код
 - помогает обсуждать идеи, упрощения и продуктовые развилки
@@ -24,7 +25,7 @@
 Можно просто попросить Codex:
 
 ```text
-Use $skill-installer to install https://github.com/podznakom/justtotalk/tree/main/skills/justtotalk
+Use $skill-installer to install https://github.com/harnessmachine/machine-talk/tree/main/skills/machine-talk
 ```
 
 Эту строку можно передать другому агенту Codex, и он сам установит скилл из репозитория.
@@ -32,27 +33,40 @@ Use $skill-installer to install https://github.com/podznakom/justtotalk/tree/mai
 Ручная установка:
 
 ```bash
-cp -R skills/justtotalk ~/.codex/skills/
+cp -R skills/machine-talk ~/.codex/skills/
 ```
 
 После установки перезапусти Codex.
 
 ## Как Использовать
 
-- `Use $justtotalk to talk me through this codebase.`
-- `Use $justtotalk to explain this feature like I'm not a programmer.`
-- `Use $justtotalk to help me think through this before we code.`
-- `Use $justtotalk to compare these options without editing anything.`
+- `Use $machine-talk to talk me through this codebase.`
+- `Use $machine-talk to explain this feature like I'm not a programmer.`
+- `Use $machine-talk to help me think through this before we code.`
+- `Use $machine-talk to compare these options without editing anything.`
+
+## ASCII-Диаграммы
+
+Machine Talk использует ASCII-диаграммы, когда у темы есть структура, которую лучше увидеть, а не только прочитать:
+
+- архитектура
+- request/data flows
+- автоматизации и agent workflows
+- идеи фич с несколькими частями
+- риски, блокеры, tradeoffs и decision trees
+
+Диаграммы пишутся на языке владельца и содержат простые объяснения прямо внутри блоков, чтобы сама схема показывала, как всё работает.
 
 ## Структура Репозитория
 
-- [skills/justtotalk](./skills/justtotalk/) - сам installable skill
+- [skills/machine-talk](./skills/machine-talk/) - сам installable skill
 - [README.md](./README.md) - описание на английском
 - [README.ru.md](./README.ru.md) - описание на русском
 
 ## Чем Отличается
 
 - сначала объясняет, а не прыгает в реализацию
+- визуализирует системы и пайплайны практичными ASCII-диаграммами
 - разговаривает по-человечески, а не как программист с программистом
 - не поддакивает, а честно указывает на слабые идеи и риски
 - не съезжает незаметно в режим редактирования

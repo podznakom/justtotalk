@@ -1,4 +1,0 @@
-interface:
-  display_name: "justtotalk"
-  short_description: "Read-only code discussions in plain language"
-  default_prompt: "Use $justtotalk to explain this in simple language without making any changes."
