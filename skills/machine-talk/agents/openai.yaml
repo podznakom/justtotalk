@@ -1,0 +1,4 @@
+interface:
+  display_name: "Machine Talk"
+  short_description: "Read-only explanations with clear ASCII diagrams"
+  default_prompt: "Use $machine-talk to explain this in simple language without making changes, and draw a clear ASCII diagram when the system, flow, idea, or risk benefits from visualization."
